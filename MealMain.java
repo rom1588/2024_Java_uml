@@ -1,0 +1,11 @@
+//23AJ119 ïΩíÀü©ñÁ
+public class MealMain{
+	public static void main(String[] args){
+		Meal meal = new Meal();
+		meal.setStapleFood(new StapleFood("Ç≤ÇÕÇÒ", 400));
+		meal.addSideDish(new Salad("ÇΩÇ‹Ç≤", 200));
+		meal.addSideDish(new Soup("ñÏçÿ", 100));
+		meal.print();
+		System.out.println("çáåv" + meal.getTotalPrice() + "â~");
+	}
+}
